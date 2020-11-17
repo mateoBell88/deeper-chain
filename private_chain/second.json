@@ -81,11 +81,27 @@
                         10000000000000000
                     ],
                     [
-                        "5Et2Qi2bzzy5F4JgoQX9cWH9qs44pPGhSfivm29D7DVY1AXk",
+                        "5HeT5QxXgXqFeXaHhvPybgZGoQrDsXhMEQKPgZ44C78HL4hR",
                         9000000000000000099999
                     ],
                     [
-                        "5GWGDYSbybbpq9FkoriaG7mAASuHHSofNzseKiBftML1yr69",
+                        "5EHGEThrWy8QxWXb8djoJeCTRwPabvjhYHLjTunJFUibHR7o",
+                        9000000000000000099999
+                    ],
+                    [
+                        "5ELQXD2X5ayDM5g6G45A6zN8GNYLVtN1JC8R9R7zhYGdzXGk",
+                        9000000000000000099999
+                    ],
+                    [
+                        "5GTyY9ZmCagS8cUqsinZijZBwdcbtrQ3UG9ZqNLLZaRKN4uh",
+                        9000000000000000099999
+                    ],
+                    [
+                        "5EFFdr4jp27X8ajLBwCnnJc8yo3RW2qgCtbpQuTPC4mYL1Nt",
+                        9000000000000000099999
+                    ],
+                    [
+                        "5CcVYyXdAie8PgsK8JK2uX544qVQD9vVwPY6vDuYdbyi1LKA",
                         9000000000000000099999
                     ]
                 ]
@@ -97,7 +113,9 @@
                 "invulnerables": [
                     "5GNJqTPyNqANBkUVMN1LPPrxXnFouWXoe2wNSmmEoLctxiZY",
                     "5HpG9w8EBLe5XCrbczpwq5TSXvedjrBGCwqxK1iQ7qUsSWFc",
-                    "5GWGDYSbybbpq9FkoriaG7mAASuHHSofNzseKiBftML1yr69"
+                    "5EHGEThrWy8QxWXb8djoJeCTRwPabvjhYHLjTunJFUibHR7o",
+                    "5GTyY9ZmCagS8cUqsinZijZBwdcbtrQ3UG9ZqNLLZaRKN4uh",
+                    "5CcVYyXdAie8PgsK8JK2uX544qVQD9vVwPY6vDuYdbyi1LKA"
                 ],
                 "forceEra": "NotForcing",
                 "slashRewardFraction": 100000000,
@@ -116,8 +134,20 @@
                         "Validator"
                     ],
                     [
-                        "5GWGDYSbybbpq9FkoriaG7mAASuHHSofNzseKiBftML1yr69",
-                        "5Et2Qi2bzzy5F4JgoQX9cWH9qs44pPGhSfivm29D7DVY1AXk",
+                        "5EHGEThrWy8QxWXb8djoJeCTRwPabvjhYHLjTunJFUibHR7o",
+                        "5HeT5QxXgXqFeXaHhvPybgZGoQrDsXhMEQKPgZ44C78HL4hR",
+                        10000000000099999,
+                        "Validator"
+                    ],
+                    [
+                        "5GTyY9ZmCagS8cUqsinZijZBwdcbtrQ3UG9ZqNLLZaRKN4uh",
+                        "5ELQXD2X5ayDM5g6G45A6zN8GNYLVtN1JC8R9R7zhYGdzXGk",
+                        10000000000099999,
+                        "Validator"
+                    ],
+                    [
+                        "5CcVYyXdAie8PgsK8JK2uX544qVQD9vVwPY6vDuYdbyi1LKA",
+                        "5EFFdr4jp27X8ajLBwCnnJc8yo3RW2qgCtbpQuTPC4mYL1Nt",
                         10000000000099999,
                         "Validator"
                     ]
@@ -146,13 +176,33 @@
                         }
                     ],
                     [
-                        "5GWGDYSbybbpq9FkoriaG7mAASuHHSofNzseKiBftML1yr69",
-                        "5GWGDYSbybbpq9FkoriaG7mAASuHHSofNzseKiBftML1yr69",
+                        "5EHGEThrWy8QxWXb8djoJeCTRwPabvjhYHLjTunJFUibHR7o",
+                        "5EHGEThrWy8QxWXb8djoJeCTRwPabvjhYHLjTunJFUibHR7o",
                         {
-                            "grandpa": "5EA8etsJqhhA2rkEzfR23xZArtrmCNN9rkgzHRp26SobFxza",
-                            "babe": "5Et2Qi2bzzy5F4JgoQX9cWH9qs44pPGhSfivm29D7DVY1AXk",
-                            "im_online": "5Et2Qi2bzzy5F4JgoQX9cWH9qs44pPGhSfivm29D7DVY1AXk",
-                            "authority_discovery": "5Et2Qi2bzzy5F4JgoQX9cWH9qs44pPGhSfivm29D7DVY1AXk"
+                            "grandpa": "5EkiLyiJE21YpdjC3Ptbw77wrwo8ZTpY2BmfFygPscDi8CGM",
+                            "babe": "5HeT5QxXgXqFeXaHhvPybgZGoQrDsXhMEQKPgZ44C78HL4hR",
+                            "im_online": "5HeT5QxXgXqFeXaHhvPybgZGoQrDsXhMEQKPgZ44C78HL4hR",
+                            "authority_discovery": "5HeT5QxXgXqFeXaHhvPybgZGoQrDsXhMEQKPgZ44C78HL4hR"
+                        }
+                    ],
+                    [
+                        "5GTyY9ZmCagS8cUqsinZijZBwdcbtrQ3UG9ZqNLLZaRKN4uh",
+                        "5GTyY9ZmCagS8cUqsinZijZBwdcbtrQ3UG9ZqNLLZaRKN4uh",
+                        {
+                            "grandpa": "5FSF8o3ZWRDBfB6nTmKRhRLz125vabtC4vBQzsHbaXCacWX5",
+                            "babe": "5ELQXD2X5ayDM5g6G45A6zN8GNYLVtN1JC8R9R7zhYGdzXGk",
+                            "im_online": "5ELQXD2X5ayDM5g6G45A6zN8GNYLVtN1JC8R9R7zhYGdzXGk",
+                            "authority_discovery": "5ELQXD2X5ayDM5g6G45A6zN8GNYLVtN1JC8R9R7zhYGdzXGk"
+                        }
+                    ],
+                    [
+                        "5CcVYyXdAie8PgsK8JK2uX544qVQD9vVwPY6vDuYdbyi1LKA",
+                        "5CcVYyXdAie8PgsK8JK2uX544qVQD9vVwPY6vDuYdbyi1LKA",
+                        {
+                            "grandpa": "5E8jpaJycfvZ1ZRwJgUoT8ghTfYdFsvebNTxPSjde1Wjeypa",
+                            "babe": "5EFFdr4jp27X8ajLBwCnnJc8yo3RW2qgCtbpQuTPC4mYL1Nt",
+                            "im_online": "5EFFdr4jp27X8ajLBwCnnJc8yo3RW2qgCtbpQuTPC4mYL1Nt",
+                            "authority_discovery": "5EFFdr4jp27X8ajLBwCnnJc8yo3RW2qgCtbpQuTPC4mYL1Nt"
                         }
                     ]
                 ]
@@ -171,7 +221,9 @@
                     "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
                     "5HGjWAeFDfFCWPsjFQdVV2Msvz2XtMktvgocEZcCj68kUMaw",
                     "5CiPPseXPECbkjWCa6MnjNokrgYjMqmKndv2rSnekmSK2DjL",
-                    "5Et2Qi2bzzy5F4JgoQX9cWH9qs44pPGhSfivm29D7DVY1AXk"
+                    "5HeT5QxXgXqFeXaHhvPybgZGoQrDsXhMEQKPgZ44C78HL4hR",
+                    "5ELQXD2X5ayDM5g6G45A6zN8GNYLVtN1JC8R9R7zhYGdzXGk",
+                    "5EFFdr4jp27X8ajLBwCnnJc8yo3RW2qgCtbpQuTPC4mYL1Nt"
                 ]
             },
             "palletElectionsPhragmen": {
@@ -201,7 +253,15 @@
                         10000000000000000
                     ],
                     [
-                        "5Et2Qi2bzzy5F4JgoQX9cWH9qs44pPGhSfivm29D7DVY1AXk",
+                        "5HeT5QxXgXqFeXaHhvPybgZGoQrDsXhMEQKPgZ44C78HL4hR",
+                        10000000000099999
+                    ],
+                    [
+                        "5ELQXD2X5ayDM5g6G45A6zN8GNYLVtN1JC8R9R7zhYGdzXGk",
+                        10000000000099999
+                    ],
+                    [
+                        "5EFFdr4jp27X8ajLBwCnnJc8yo3RW2qgCtbpQuTPC4mYL1Nt",
                         10000000000099999
                     ]
                 ]
@@ -259,7 +319,9 @@
                     "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy",
                     "5HGjWAeFDfFCWPsjFQdVV2Msvz2XtMktvgocEZcCj68kUMaw",
                     "5CiPPseXPECbkjWCa6MnjNokrgYjMqmKndv2rSnekmSK2DjL",
-                    "5Et2Qi2bzzy5F4JgoQX9cWH9qs44pPGhSfivm29D7DVY1AXk"
+                    "5HeT5QxXgXqFeXaHhvPybgZGoQrDsXhMEQKPgZ44C78HL4hR",
+                    "5ELQXD2X5ayDM5g6G45A6zN8GNYLVtN1JC8R9R7zhYGdzXGk",
+                    "5EFFdr4jp27X8ajLBwCnnJc8yo3RW2qgCtbpQuTPC4mYL1Nt"
                 ]
             },
             "palletVesting": {
