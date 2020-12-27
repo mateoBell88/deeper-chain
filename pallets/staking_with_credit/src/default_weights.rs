@@ -23,8 +23,7 @@
 
 use frame_support::weights::{constants::RocksDbWeight as DbWeight, Weight};
 
-pub struct WeightInfo;
-impl pallet_staking::WeightInfo for WeightInfo {
+impl crate::WeightInfo for () {
     fn bond() -> Weight {
         (144278000 as Weight)
             .saturating_add(DbWeight::get().reads(5 as Weight))
